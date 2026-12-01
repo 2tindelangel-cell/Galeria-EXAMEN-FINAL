@@ -2,7 +2,7 @@ alert("Bienvenido a mi galeria");
 const img1 = document.getElementById('img1');
 if (img1) {
     img1.addEventListener('click', function() {
-        alert( img1.alt + "Usted hizo click en esta imagen de un Carro Deportivo");
+        alert("Usted hizo click en esta imagen de un Carro Deportivo");
     });
 }
 const img2 = document.getElementById('img2');

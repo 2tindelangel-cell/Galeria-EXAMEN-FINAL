@@ -4,7 +4,7 @@
     object-fit: cover;
     justify-content: center;
     align-items: center;
-    
+
 }
 .Galeria img{
     width: 100%;
@@ -14,7 +14,6 @@
     cursor:pointer;
     border-radius: 15px;
     border: 2px solid #000;
-    display:inline-table (2 table-column)
 }
 .Galeria img:hover{
     transform: scale(1.1);
